@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#e8f2f6">
+    <title>About | SorSU ProfRate</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="theme.js"></script>
+  </head>
+  <body class="app-body" data-page="about">
+    <header class="app-header">
+      <div class="header-inner">
+        <div class="header-left">
+          <div class="dropdown profile-dropdown">
+            <button class="profile-button dropdown-trigger" type="button" aria-expanded="false">
+              <img class="avatar" src="images/logo.png" alt="">
+              <span class="profile-name">SorSU User</span>
+              <span class="chevron" aria-hidden="true">⌄</span>
+            </button>
+            <div class="dropdown-menu" hidden>
+              <a href="#profile">My profile</a>
+              <a href="#ratings">My ratings</a>
+              <button type="button" data-action="logout">Log out</button>
+            </div>
+          </div>
+        </div>
+        <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="app-nav" aria-label="Main navigation">
+          <a href="main.html">HOME</a>
+          <a class="active" href="about.html" aria-current="page">ABOUT</a>
+          <a href="courses.html">COURSES</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button theme-toggle" type="button" aria-label="Switch to night mode" title="Switch theme">
+            <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+            <svg class="night-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.5 8.5 0 1 0 20.2 15.2Z"></path></svg>
+          </button>
+          <div class="dropdown settings-dropdown">
+            <button class="icon-button dropdown-trigger" type="button" aria-label="Settings" aria-expanded="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19 13.5a7.5 7.5 0 0 0 0-3l2-1.5-2-3.5-2.4 1a7.5 7.5 0 0 0-2.6-1.5L13.5 2h-4L9 5a7.5 7.5 0 0 0-2.6 1.5L4 5.5 2 9l2 1.5a7.5 7.5 0 0 0 0 3L2 15l2 3.5 2.4-1A7.5 7.5 0 0 0 9 19l.5 3h4l.5-3a7.5 7.5 0 0 0 2.6-1.5l2.4 1 2-3.5-2-1.5Z"></path></svg>
+            </button>
+            <div class="dropdown-menu dropdown-menu-right" hidden><a href="#account">Account</a><a href="#privacy">Privacy</a><a href="#help">Help</a></div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="content-shell placeholder-shell">
+      <section class="placeholder-card">
+        <p class="eyebrow">SORSOGON STATE UNIVERSITY</p>
+        <h1>About SorSU ProfRate</h1>
+        <p>This page is a placeholder. Campus information will be added here soon.</p>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

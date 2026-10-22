@@ -1,0 +1,392 @@
+{
+    "professor": [
+        {
+            "id": 15,
+            "name": "Rey C. Rodrigueza, PhD",
+            "department_or_role": "Former CICT Dean. CS 212 Introduction to Computational Science, CS 121 Discrete Structures 2. Adviser of 2nd Best CS Thesis 2025 (Bus Tracker)",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 16,
+            "name": "Ruel Grafia",
+            "department_or_role": "Acting CICT Dean. Former BSIT Program Chair",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 17,
+            "name": "Mark Anthony D. Dipad, MIT",
+            "department_or_role": "CC 102 Fundamentals of Programming, CC 103 Intermediate Programming. Faculty Organization President (as of May 2024)",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 18,
+            "name": "Jonel B. Prado, MIT",
+            "department_or_role": "CC 104 Data Structures and Algorithms, CS 221 Algorithms and Complexity, CS 311 Automata Theory and Formal Languages. BesMART co-author",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 19,
+            "name": "Noemi D. Dioneda, MIT",
+            "department_or_role": "CC 101 Introduction to Computing, CC 105 Information Management. Adviser of Best CS Thesis 2025 (SPENDWISE). BesMART co-author",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 20,
+            "name": "Jason Paul L. Glina, MIT",
+            "department_or_role": "CS 222 Human-Computer Interaction, CS Free Elective",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 21,
+            "name": "Ceilo Gabotero",
+            "department_or_role": "CC 106a Applications Development and Emerging Technologies 1",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 22,
+            "name": "Ailen S. Laguda",
+            "department_or_role": "CS 313 Software Engineering 1",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 23,
+            "name": "Mark Luis L. Enteria",
+            "department_or_role": "CS 211 Object-Oriented Programming",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 24,
+            "name": "Adam M. Monreal",
+            "department_or_role": "College of ICT Core Faculty Member",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 25,
+            "name": "Zoren F. Madridano",
+            "department_or_role": "BS Information Technology Core Faculty Member",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 26,
+            "name": "Aldin D. Labo, MaMathEd",
+            "department_or_role": "3rd Best Research Paper, Jan 2025 (Number Theory learning material). S4C adviser (AY 2023-2024)",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 27,
+            "name": "Jay Rivera, MIS",
+            "department_or_role": "Computing Society adviser (AY 2023-2024)",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 28,
+            "name": "Richard G. Rabulan, MIT",
+            "department_or_role": "KAAGAPAY-NSTP adviser (AY 2023-2024)",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 29,
+            "name": "Homer G. Fuentes",
+            "department_or_role": "Adviser of Best BSIS Capstone 2025",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 30,
+            "name": "John Mark D. Gabrentina",
+            "department_or_role": "Adviser of 2nd Best BSIS Capstone 2025",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 31,
+            "name": "Auldrie Anne C. Escobal",
+            "department_or_role": "Adviser of Best BSIT Capstone 2025",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 32,
+            "name": "Anthony S. Gacis",
+            "department_or_role": "Adviser of 2nd Best BSIT Capstone 2025",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 33,
+            "name": "Nestor Lasala Jr.",
+            "department_or_role": "BesMART co-author (Best Research Paper, Jan 2025). Assumed faculty",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 34,
+            "name": "Jhonner Ricafort",
+            "department_or_role": "BesMART co-author (Best Research Paper, Jan 2025). Assumed faculty",
+            "group_label": "Computer Science and ICT",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 35,
+            "name": "Jade Nicholas M. Fabella",
+            "department_or_role": "CSMath 1, 2 and 3, CS 121 Discrete Structures 2",
+            "group_label": "Math and General Education",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 36,
+            "name": "Adrian L. Lobrin",
+            "department_or_role": "CS 111 Discrete Structures 1, GEC 4 Mathematics in the Modern World",
+            "group_label": "Math and General Education",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 37,
+            "name": "Mary Rose Gil Ebdani",
+            "department_or_role": "CS 122 Disaster Risk Reduction & Management. Sports Kinetics Club adviser (AY 2023-2024)",
+            "group_label": "Math and General Education",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 38,
+            "name": "Eula Ceelin V. Barcarse",
+            "department_or_role": "GEC 1 Understanding the Self",
+            "group_label": "Math and General Education",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 39,
+            "name": "Mary Ann D. Especial, MAEd",
+            "department_or_role": "GEC 2 Mga Babasahin Hinggil sa Kasaysayan ng Pilipinas",
+            "group_label": "Math and General Education",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 40,
+            "name": "Montisso G. Navarro, MAEd",
+            "department_or_role": "GEC 5 Purposive Communication. STAND adviser (AY 2023-2024)",
+            "group_label": "Math and General Education",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 41,
+            "name": "Kimberly Alamares",
+            "department_or_role": "GEC 6 Art Appreciation. GEC Faculty Member",
+            "group_label": "Math and General Education",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 42,
+            "name": "Corazon G. Bongalosa",
+            "department_or_role": "GEC Faculty and IRO Coordinator",
+            "group_label": "Math and General Education",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 43,
+            "name": "Charmaine J. Mesa",
+            "department_or_role": "Path Fit 1 to 3 (Physical Activities Toward Health and Fitness)",
+            "group_label": "Math and General Education",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        }
+    ],
+    "staff": [
+        {
+            "id": 44,
+            "name": "Ma. Elena C. Demdam, PhD",
+            "department_or_role": "Campus Director",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 45,
+            "name": "Diana V. Sales, DBA",
+            "department_or_role": "Former CBME Dean. BS Entrepreneurship Core Faculty Member",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 46,
+            "name": "Led L. Despuig, DBA",
+            "department_or_role": "Program Chair, BS Entrepreneurship",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 47,
+            "name": "Abbie Dale A. Goyal, MAEd",
+            "department_or_role": "Student Development & Services Coordinator. SSC adviser. Adviser of Best BPA Thesis 2025",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 48,
+            "name": "Jopet Vincent B. Medalla, MAEd",
+            "department_or_role": "Coordinator, Student Development & Services. English lecturer, CICT",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 49,
+            "name": "Rytzz M. Obsum",
+            "department_or_role": "Coordinator, Student Council Affairs. CBI adviser (AY 2023-2024)",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 50,
+            "name": "Rommel R. Regala",
+            "department_or_role": "Adviser of 2nd Best BPA Thesis 2025",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 51,
+            "name": "Marilyn N. Inocentes, MBA",
+            "department_or_role": "Coordinator, ILDO/Placement",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 52,
+            "name": "Charmaine G. Janoras, MAEd",
+            "department_or_role": "Coordinator, Sports",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 53,
+            "name": "Renibec A. Balaguer, MMPA",
+            "department_or_role": "Campus Registrar",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 54,
+            "name": "Atty. Michael B. Bongalonta, CPA, DBA",
+            "department_or_role": "JPIA adviser (AY 2023-2024)",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 55,
+            "name": "Eddie Jr. P. Golpeo, LPT",
+            "department_or_role": "UPS adviser (AY 2023-2024)",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 56,
+            "name": "Gloriane G. Delmonte, MBA",
+            "department_or_role": "YES adviser (AY 2023-2024)",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 57,
+            "name": "Amelyn G. Gonzales, RN",
+            "department_or_role": "Red Cross Youth Council adviser (AY 2023-2024)",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 58,
+            "name": "John Mathew D. Diño",
+            "department_or_role": "The Freethinker adviser (AY 2023-2024)",
+            "group_label": "Administration & Coordinators",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        }
+    ],
+    "guard": [
+        {
+            "id": 11,
+            "name": "Noel R. Fernandez",
+            "department_or_role": "Security Guard",
+            "group_label": "Security Guards",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 12,
+            "name": "Danilo S. Perez",
+            "department_or_role": "Security Guard",
+            "group_label": "Security Guards",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 13,
+            "name": "Arnel B. Torres",
+            "department_or_role": "Security Guard",
+            "group_label": "Security Guards",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        },
+        {
+            "id": 14,
+            "name": "Joel M. Aquino",
+            "department_or_role": "Security Guard",
+            "group_label": "Security Guards",
+            "image_url": "/images/placeholder-person.png",
+            "is_placeholder": true
+        }
+    ]
+}
